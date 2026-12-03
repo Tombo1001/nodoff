@@ -5,7 +5,7 @@ go 1.26.11
 require (
 	fyne.io/systray v1.12.2
 	github.com/danieljoos/wincred v1.2.3
-	github.com/eclipse/paho.mqtt.golang v1.5.1
+	github.com/eclipse/paho.mqtt.golang v1.5.2
 	github.com/tc-hib/winres v0.3.1
 	golang.org/x/sys v0.50.0
 )
