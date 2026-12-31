@@ -11,7 +11,7 @@ import json, sys, pathlib, http.server
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 HTML = (ROOT / "ui.html").read_text(encoding="utf-8")
 STATE = {
-    "version": "0.2.1", "go": "go1.26.11", "host": "DESK-PC",
+    "version": "0.2.1", "go": "go1.26.12", "host": "DESK-PC",
     "data_dir": r"C:\Users\you\AppData\Local\nodoff",
     "general": {"open_settings_on_start": False, "poll_seconds": 30, "off_mode": "standby",
                 "start_at_login": True, "start_entry_stale": False,

@@ -107,7 +107,7 @@ nodoff's settings and exe sit in your own profile, so other programs running as 
 
 ## Build
 
-Any OS with Go 1.26.11 or later. No cgo and no C compiler.
+Any OS with Go 1.26.12 or later. No cgo and no C compiler.
 
 ```bash
 ./scripts/build.sh            # vet, test, then dist/nodoff.exe
