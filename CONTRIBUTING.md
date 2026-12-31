@@ -22,4 +22,4 @@ The parsers (EDID, capabilities strings, MQTT topics, settings, the double-tap t
 - Run `./scripts/build.sh` before you open a pull request. Run `GOOS=windows govulncheck ./...` if you changed a dependency.
 - A release bumps `version.go` and `CHANGELOG.md`. Pushing a `v*` tag builds a draft release.
 
-`CLAUDE.md` holds the same notes in the form AI coding agents read.
+`AGENTS.md` holds the same notes in the form AI coding agents read.
